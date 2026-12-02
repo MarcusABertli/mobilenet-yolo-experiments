@@ -1,0 +1,21 @@
+# Large dataset archive (exceeds GitHub 100 MiB limit; downloaded via kagglehub in notebooks)
+bananalsd (optional) dataset.zip
+*.zip
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Environment & secrets
+.env
+.env.*
+
+# Training / runtime artifacts
+runs/
+*.egg-info/
+
+# OS files
+.DS_Store
+Thumbs.db
