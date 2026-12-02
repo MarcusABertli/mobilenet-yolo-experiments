@@ -1,5 +1,7 @@
 # 🔬 MobileNet & YOLO — Computer Vision Experiments
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![MobileNetV2](https://img.shields.io/badge/MobileNetV2-4285F4?style=for-the-badge) ![YOLOv8](https://img.shields.io/badge/YOLOv8-111111?style=for-the-badge) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
 A hands-on computer vision repository exploring image classification, transfer learning, and object detection using Python and PyTorch.
 
 This repository documents my experiments with **MobileNetV2** and **YOLO**, focusing on understanding deep learning architectures, pretrained models, model inference, and practical computer vision workflows.
